@@ -1,0 +1,35 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+py310env/
+venv/
+.venv/
+
+# Model weights (too large for git)
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+
+# Generated 3D models
+*.glb
+*.obj
+*.fbx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temp
+/tmp/
+*.tar.gz
